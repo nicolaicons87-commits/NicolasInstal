@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+<a class="btn call" href="tel:+37368129925">Sună acum</a>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Instalator Chișinău  | Ajung în 30 min | Reparații urgente</title>
+<meta name="description" content="Instalator Chișinău. Ajung rapid în 30-60 minute. Reparații urgente, desfundare canalizare, montaj boilere.">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="instalator Chișinău, instalator urgent Chișinău, desfundare canalizare Chișinău, reparații țevi Chișinău, instalare boiler Chișinău, instalator 24/7 Chișinău">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:'Inter',sans-serif;background:#0b1220;color:#e5e7eb}
+header{background:url('teava1.jpg') center/cover no-repeat;position:relative;padding:120px 20px;text-align:center}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.7),rgba(0,0,0,.9))}
+header *{position:relative;z-index:2}
+h1{font-size:48px;margin:0;font-weight:700}
+.subtitle{font-size:20px;margin-top:10px}
+.badges{margin-top:15px;font-size:14px;opacity:.9}
+.container{max-width:1100px;margin:auto;padding:20px}
+.card{background:#0f172a;border-radius:20px;padding:28px;margin-bottom:25px;box-shadow:0 20px 50px rgba(0,0,0,.6);opacity:0;transform:translateY(50px);transition:.7s}
+.card.show{opacity:1;transform:translateY(0)}
+.btn{display:inline-block;padding:16px 28px;border-radius:12px;text-decoration:none;font-weight:700;margin:10px 5px}
+.call{background:#22c55e;color:#000}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.service{background:#020617;padding:15px;border-radius:12px;text-align:center}
+
+.slider{position:relative;overflow:hidden;border-radius:18px}
+.slides{display:flex;transition:transform .6s ease}
+.slide{min-width:100%;position:relative}
+.slide img{width:100%;height:420px;object-fit:cover;transition:.5s}
+.slide:hover img{transform:scale(1.08)}
+.overlay{position:absolute;bottom:0;left:0;width:100%;padding:20px;background:linear-gradient(to top,rgba(0,0,0,.8),transparent)}
+
+.nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);border:none;color:#fff;font-size:24px;padding:10px;border-radius:50%}
+.prev{left:10px}.next{right:10px}
+
+.call-fixed{position:fixed;bottom:0;left:0;width:100%;background:#22c55e;color:#000;text-align:center;padding:16px;font-weight:800;text-decoration:none;font-size:18px}
+.service:hover{transform:translateY(-5px);transition:.3s}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Instalator Chișinău</h1>
+<div class="subtitle">Ajung în 30 minute • Intervenții urgente </div>
+<div class="badges">✔️ 100+ clienți • ✔️ 5★ rating • ✔️ Garanție</div>
+<a class="btn call" href="tel:+37368129925">📞 Sună acum</a>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Lucrări reale</h2>
+<div class="slider">
+<div class="slides" id="slides">
+<div class="slide"><img src="teava1.jpg" alt="instalator Chișinău țevi"></div>
+<div class="slide"><img src="baie1.jpg" alt="instalație baie Chișinău"></div>
+<div class="slide"><img src="boiler1.jpg" alt="montaj boiler Chișinău"></div>
+<div class="slide"><img src="reparatie1.jpg" alt="reparații instalații Chișinău"></div>
+</div>
+<button class="nav prev" onclick="moveSlide(-1)">❮</button>
+<button class="nav next" onclick="moveSlide(1)">❯</button>
+</div>
+</div>
+
+<div class="card">
+<h2>Servicii</h2>
+<div class="services">
+<div class="service">Reparații urgente</div>
+<div class="service">Desfundare canalizare</div>
+<div class="service">Montaj instalații</div>
+<div class="service">Instalare boilere</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Instalator Chișinău – intervenții rapide</h2>
+<p>Ofer servicii profesionale de instalator în Chișinău si in suburbiile Chisinaului, disponibile . Ajung rapid în 30–60 minute pentru orice problemă urgentă.</p>
+<p>Execut lucrări de desfundare canalizare, reparații țevi, montaj instalații sanitare și instalare boilere în toate sectoarele: Botanica, Buiucani, Centru, Râșcani și Ciocana,si suburbiile Chisinaului.</p>
+<p>Dacă ai nevoie de un instalator urgent în Chișinău, sună acum pentru intervenție rapidă și lucrare garantată.</p>
+</div>
+
+<div class="card">
+<h2>Contact rapid</h2>
+<p>📞 068129925</p>
+<a class="btn call" href="tel:+37368129925">Sună acum</a>
+
+</div>
+
+</div>
+
+<a href="tel:+37368129925" class="call-fixed">📞 Sună acum</a>
+
+<script>
+let index=0;
+const slides=document.getElementById('slides');
+const total=slides.children.length;
+function moveSlide(step){index=(index+step+total)%total;slides.style.transform=`translateX(-${index*100}%)`;}
+setInterval(()=>moveSlide(1),4000);
+
+const cards=document.querySelectorAll('.card');
+window.addEventListener('scroll',()=>{
+cards.forEach(card=>{
+const top=card.getBoundingClientRect().top;
+if(top<window.innerHeight-100){card.classList.add('show');}
+});
+});
+</script>
+
+</body>
+</html>
